@@ -1,9 +1,8 @@
+numpy==1.26.4
+opencv-python<=4.6.0.66
+Pillow<=10.2.0
 filterpy
 numba
-numpy
-numpy
-opencv-python
-Pillow
 scipy
 torch
 torchvision
