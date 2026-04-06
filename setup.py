@@ -69,7 +69,7 @@ version_info = ({})
 def get_version():
     version_ns = {}
     with open(version_file, 'r') as f:
-        exec(compile(f.read(), version_ns))
+        exec(f.read(), version_ns))
     return version_ns['__version__']
 
 
