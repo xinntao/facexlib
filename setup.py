@@ -70,7 +70,7 @@ def get_version():
     version_ns = {}
     with open(version_file, 'r') as f:
         exec(compile(f.read(), version_ns))
-    return versioin_ns['__version__']
+    return version_ns['__version__']
 
 
 def get_requirements(filename='requirements.txt'):
