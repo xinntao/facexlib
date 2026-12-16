@@ -21,4 +21,6 @@ def init_parsing_model(model_name='bisenet', half=False, device='cuda', model_ro
     model.load_state_dict(load_net, strict=True)
     model.eval()
     model = model.to(device)
+    if half:
+        model = model.half()
     return model
