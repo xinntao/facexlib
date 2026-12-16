@@ -25,15 +25,15 @@ Other recommended projects: &emsp; :arrow_forward: [Real-ESRGAN](https://github.
 
 | Function | Sources  | Original LICENSE |
 | :--- | :---:        |     :---:      |
-| [Detection](facexlib/detection/README.md) | [Pytorch_Retinaface](https://github.com/biubug6/Pytorch_Retinaface) | MIT |
+| [Detection](facexlib/detection) | [Pytorch_Retinaface](https://github.com/biubug6/Pytorch_Retinaface) | MIT |
 | [Alignment](facexlib/alignment/README.md) |[AdaptiveWingLoss](https://github.com/protossw512/AdaptiveWingLoss) | Apache 2.0 |
-| [Recognition](facexlib/recognition/README.md) | [InsightFace_Pytorch](https://github.com/TreB1eN/InsightFace_Pytorch) | MIT |
-| [Parsing](facexlib/parsing/README.md) | [face-parsing.PyTorch](https://github.com/zllrunning/face-parsing.PyTorch) | MIT |
-| [Matting](facexlib/matting/README.md) | [MODNet](https://github.com/ZHKKKe/MODNet) | CC 4.0 |
-| [Headpose](facexlib/headpose/README.md) | [deep-head-pose](https://github.com/natanielruiz/deep-head-pose) | Apache 2.0  |
+| [Recognition](facexlib/recognition) | [InsightFace_Pytorch](https://github.com/TreB1eN/InsightFace_Pytorch) | MIT |
+| [Parsing](facexlib/parsing) | [face-parsing.PyTorch](https://github.com/zllrunning/face-parsing.PyTorch) | MIT |
+| [Matting](facexlib/matting) | [MODNet](https://github.com/ZHKKKe/MODNet) | CC 4.0 |
+| [Headpose](facexlib/headpose) | [deep-head-pose](https://github.com/natanielruiz/deep-head-pose) | Apache 2.0  |
 | [Tracking](facexlib/tracking/README.md) |  [SORT](https://github.com/abewley/sort) | GPL 3.0 |
-| [Assessment](facexlib/assessment/README.md) | [hyperIQA](https://github.com/SSL92/hyperIQA) | - |
-| [Utils](facexlib/utils/README.md) | Face Restoration Helper | - |
+| [Assessment](facexlib/assessment) | [hyperIQA](https://github.com/SSL92/hyperIQA) | - |
+| [Utils](facexlib/utils) | Face Restoration Helper | - |
 
 ## :eyes: Demo and Tutorials
 
