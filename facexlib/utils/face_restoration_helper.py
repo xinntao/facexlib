@@ -109,7 +109,12 @@ class FaceRestoreHelper(object):
         """img can be image path or cv2 loaded image."""
         # self.input_img is Numpy array, (h, w, c), BGR, uint8, [0, 255]
         if isinstance(img, str):
-            img = cv2.imread(img)
+            img_path = img
+            img = cv2.imread(img_path)
+            if img is None:
+                raise ValueError(f'Failed to read image from {img_path}.')
+        if img is None:
+            raise ValueError('Input image cannot be None.')
 
         if np.max(img) > 256:  # 16-bit image
             img = img / 65535 * 255
